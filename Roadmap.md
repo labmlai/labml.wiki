@@ -15,4 +15,6 @@ Can merge the two calls into one and make it cleaner.
 
 ## Make saving in python header files optional
 
+## Improve visualization API
+
 ## Save git diffs if repo is dirty
